@@ -751,7 +751,7 @@ export const translations = {
         },
         {
           title: "Patjhad Mein Patte Girte Hai, Baadal Sawan Mein Barasta Hai",
-          credits: ["Singer - Agam Nigam", "Lyrics & Music - Ravi Bhatia"],
+          credits: ["Singer - Jai Kishan Srivastava", "Lyrics & Music - Ravi Bhatia"],
         },
         {
           title: "Dekho Ladli Chali Sasural Bidai - Avadhi Vidai Geet",
