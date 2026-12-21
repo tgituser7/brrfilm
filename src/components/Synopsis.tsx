@@ -33,6 +33,7 @@ export function Synopsis() {
               alt={t.synopsis.title}
               width={1536}
               height={1024}
+              sizes="(max-width: 640px) 90vw, 384px"
               className="h-auto w-full object-cover"
             />
           </div>
@@ -49,6 +50,7 @@ export function Synopsis() {
               alt={t.synopsis.title}
               width={1671}
               height={941}
+              sizes="(max-width: 640px) 90vw, 512px"
               className="h-auto w-full object-contain"
             />
           </div>

@@ -36,7 +36,7 @@ const bodyHi = Noto_Sans_Devanagari({
 });
 
 const DESCRIPTION =
-  "बोलो राधे राधे — गौ माता, किसान और गांव की एक पवित्र सिनेमाई गाथा। Bolo Radhe Radhe — a sacred cinematic saga of Gau Mata, the farmer, and the village. A film by Ravi Bhatia.";
+  "बोलो राधे राधे — गौ माता, किसान और गांव की पवित्र गाथा। A devotional film by Ravi Bhatia. In theatres 2027.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

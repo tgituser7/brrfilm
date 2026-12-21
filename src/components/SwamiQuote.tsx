@@ -24,6 +24,7 @@ export function SwamiQuote() {
             alt={t.swamiQuote.name}
             width={1024}
             height={1536}
+            sizes="(max-width: 640px) 90vw, 340px"
             className="h-auto w-full object-cover"
           />
         </div>
@@ -68,6 +69,7 @@ export function SwamiQuote() {
             alt={t.swamiQuote.name}
             width={1024}
             height={1536}
+            sizes="(max-width: 640px) 90vw, 340px"
             className="h-auto w-full object-cover"
           />
         </div>

@@ -19,6 +19,7 @@ export function GomataSevaForum() {
             alt="Gomata Seva Forum"
             width={380}
             height={340}
+            sizes="170px"
             className="h-auto w-full"
           />
         </div>

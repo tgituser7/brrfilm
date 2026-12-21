@@ -34,6 +34,7 @@ export function AboutDirector() {
               alt={t.director.name}
               width={682}
               height={866}
+              sizes="(max-width: 640px) 90vw, 384px"
               className="h-auto w-full object-cover"
               priority={false}
             />

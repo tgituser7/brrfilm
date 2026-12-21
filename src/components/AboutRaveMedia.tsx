@@ -25,6 +25,7 @@ export function AboutRaveMedia() {
               alt="Rave Media"
               width={12406}
               height={6476}
+              sizes="220px"
               className="h-auto w-full"
             />
           </div>

@@ -18,6 +18,7 @@ export function MessageSection() {
               alt={`${t.hero.title1} ${t.hero.title2}`}
               width={4961}
               height={3508}
+              sizes="(max-width: 640px) 90vw, 380px"
               className="h-auto w-full object-cover"
             />
           </div>
