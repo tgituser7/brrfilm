@@ -14,7 +14,13 @@ export function Hero() {
 
   const content = (
     <div className="mx-auto max-w-xl text-center sm:mx-0 sm:text-left">
-      <p className="animate-fade-up divider-ornament justify-center font-heading text-lg text-crimson sm:justify-start sm:text-[2.4rem]">
+      <h1 className="text-gold-deep animate-fade-up font-heading text-4xl font-bold leading-tight sm:text-6xl">
+        {t.hero.title1} {t.hero.title2}
+      </h1>
+      <p
+        className="animate-fade-up divider-ornament mt-3 justify-center font-heading text-lg text-crimson sm:justify-start sm:text-[2.4rem]"
+        style={{ animationDelay: "0.1s" }}
+      >
         {t.hero.ornament}
       </p>
 
