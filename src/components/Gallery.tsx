@@ -13,20 +13,21 @@ const photos = [
   "/gallery-7.jpeg",
   "/gallery-8.jpeg",
   "/gallery-11.jpg",
-  "/gallery-12.jpg",
   "/gallery-13.jpg",
-  "/gallery-14.jpg",
   "/gallery-15.jpg",
-  "/gallery-16.jpg",
 ];
 
 const FEATURED_PHOTOS = [
   { src: "/gallery-9.jpg", position: "object-center" },
   { src: "/gallry-10.jpeg", position: "object-top" },
+  { src: "/gallery-12.jpg", position: "object-center" },
+  { src: "/gallery-14.jpg", position: "object-top" },
+  { src: "/gallery-16.jpg", position: "object-center" },
 ];
 
 const PHOTO_POSITIONS: Record<number, string> = {
   7: "object-[60%_center]",
+  9: "object-[center_68%]",
 };
 
 export function Gallery() {
