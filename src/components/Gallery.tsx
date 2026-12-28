@@ -12,6 +12,12 @@ const photos = [
   "/gallery-6.jpg",
   "/gallery-7.jpeg",
   "/gallery-8.jpeg",
+  "/gallery-11.jpg",
+  "/gallery-12.jpg",
+  "/gallery-13.jpg",
+  "/gallery-14.jpg",
+  "/gallery-15.jpg",
+  "/gallery-16.jpg",
 ];
 
 const FEATURED_PHOTOS = [
